@@ -1,0 +1,18 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="60ee844c-7b22-43a4-8a38-8275fef32f7c" />
+  <Project Path="RedPanda.MCP/RedPanda.MCP.csproj" Id="f2aac3ed-a58b-4e86-b391-f87657d27afe" />
+  <Project Path="RedPanda.Test/RedPanda.Test.csproj">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+  <Project Path="RedPanda.WPF/RedPanda.WPF.csproj" Id="d923b49a-1452-4cb6-8dd8-dafeede9d816" />
+  <Project Path="RedPanda/RedPanda.csproj">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>
